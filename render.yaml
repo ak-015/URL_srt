@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: url-shortener
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false        # Render will prompt you to fill this in
+      - key: BASE_URL
+        sync: false        # Render will prompt you to fill this in
